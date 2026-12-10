@@ -1,0 +1,23 @@
+# Arduino build and editor files
+build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.a
+*.so
+*.exe
+*.out
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.sln
+*.vcxproj
