@@ -78,3 +78,16 @@ This is a local-network learning project, not an internet-facing secure system. 
 - Add distance threshold alerts
 - Add mobile-friendly charts and sensor history
 - Add MQTT integration
+- 
+## Featured Projects
+
+### ESP32 Smart Core Hub
+An ESP32-S3 based IoT project featuring:
+- Wi-Fi based web dashboard
+- Two LED controls
+- Ultrasonic distance monitoring
+- Responsive dark-themed interface
+
+[View Project](https://github.com/irfanullahsubhani/esp32-smart-core-hub)
+
+
